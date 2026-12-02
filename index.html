@@ -1,0 +1,1200 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MP Tratamientos Estéticos - Uñas en Tendencia</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts para replicar fielmente la tipografía del flyer -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Bodoni+Moda:opsz,wght@6..96,600;6..96,700&family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,700;0,900;1,700&display=swap" rel="stylesheet">
+    <!-- FontAwesome para iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        /* Estilos personalizados para replicar exactamente la estética del flyer */
+        :root {
+            --bg-pink-top: #F8BBD0;
+            --bg-pink-mid: #F4A7C4;
+            --bg-pink-bot: #FCE4EC;
+            --bar-lilac: #CE93D8;
+            --bar-lilac-hover: #BA68C8;
+            --combo-pink: #F8D1E0;
+            --promo-purple: #BA68C8;
+            --promo-purple-dark: #AB47BC;
+            --text-ink: #1A0A10;
+            --sparkle-wine: #AD1457;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background: radial-gradient(circle at 20% 15%, #FCE4EC 0%, #F8BBD0 45%, #F48FB1 100%);
+            min-height: 100vh;
+            color: var(--text-ink);
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        /* Textura sutil de destellos / glitter en el fondo */
+        .glitter-bg {
+            background-image: 
+                radial-gradient(rgba(255, 255, 255, 0.45) 1px, transparent 1px),
+                radial-gradient(rgba(255, 255, 255, 0.25) 1.5px, transparent 1.5px);
+            background-size: 36px 36px, 54px 54px;
+            background-position: 0 0, 18px 22px;
+        }
+
+        /* Tipografía "uñas" */
+        .font-unas {
+            font-family: 'Playfair Display', serif;
+            font-weight: 900;
+            letter-spacing: -0.04em;
+            line-height: 0.85;
+        }
+
+        /* Tipografía "TENDENCIA" alta y elegante */
+        .font-tendencia {
+            font-family: 'Bodoni Moda', serif;
+            font-weight: 600;
+            transform: scaleY(1.28);
+            transform-origin: bottom;
+            letter-spacing: 0.02em;
+            display: inline-block;
+        }
+
+        /* Tipografía gruesa estilo Slab Serif para servicios y precios */
+        .font-slab {
+            font-family: 'Alfa Slab One', serif;
+            letter-spacing: 0.02em;
+        }
+
+        /* Efecto neón / contorno doble para "PROMO DICIEMBRE" */
+        .promo-neon-text {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 800;
+            color: #F3E5F5;
+            -webkit-text-stroke: 2px #9C27B0;
+            text-shadow: 
+                0 0 2px #fff,
+                0 0 8px #BA68C8,
+                0 2px 4px rgba(106, 27, 154, 0.45);
+            letter-spacing: 0.04em;
+        }
+
+        /* Cuadrado Logo MP con degradado y sombra inferior realista */
+        .mp-logo-box {
+            background: linear-gradient(145deg, #E1BEE7 0%, #CE93D8 55%, #BA68C8 100%);
+            box-shadow: 0 6px 10px -2px rgba(74, 20, 140, 0.35);
+            position: relative;
+        }
+        .mp-logo-box::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 6%;
+            width: 88%;
+            height: 6px;
+            background: rgba(49, 10, 80, 0.35);
+            filter: blur(3px);
+            border-radius: 50%;
+            z-index: -1;
+        }
+
+        /* Animación suave para estrellitas de 4 puntas */
+        @keyframes pulseStar {
+            0%, 100% { transform: scale(1) rotate(0deg); opacity: 0.75; }
+            50% { transform: scale(1.12) rotate(5deg); opacity: 1; }
+        }
+        .star-sparkle {
+            animation: pulseStar 4s ease-in-out infinite;
+            pointer-events: none;
+        }
+
+        /* Scrollbar personalizada */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #FCE4EC;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #CE93D8;
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #AB47BC;
+        }
+    </style>
+</head>
+<body class="glitter-bg selection:bg-purple-300 selection:text-purple-950 pb-24">
+
+    <!-- Contenedor Principal estilo Flyer Responsive -->
+    <main class="max-w-2xl mx-auto px-4 sm:px-6 pt-5 pb-10 relative">
+
+        <!-- Estrellas de 4 puntas decorativas SVG (Idénticas a las del flyer) -->
+        <!-- Estrella superior izquierda -->
+        <svg class="star-sparkle w-14 h-14 sm:w-16 sm:h-16 absolute top-44 -left-2 sm:left-0 text-[#AD1457] opacity-80" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M50 5 Q52 48 95 50 Q52 52 50 95 Q48 52 5 50 Q48 48 50 5 Z" />
+        </svg>
+        <!-- Estrella superior derecha -->
+        <svg class="star-sparkle w-14 h-14 sm:w-16 sm:h-16 absolute top-40 right-2 sm:right-6 text-[#AD1457] opacity-80" style="animation-delay: 1s;" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M50 5 Q52 48 95 50 Q52 52 50 95 Q48 52 5 50 Q48 48 50 5 Z" />
+        </svg>
+        <!-- Estrella media izquierda -->
+        <svg class="star-sparkle w-11 h-11 absolute top-[62%] left-1 text-[#AD1457] opacity-70" style="animation-delay: 2s;" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M50 5 Q52 48 95 50 Q52 52 50 95 Q48 52 5 50 Q48 48 50 5 Z" />
+        </svg>
+        <!-- Estrella sobre promo -->
+        <svg class="star-sparkle w-12 h-12 absolute top-[58%] left-[32%] text-[#AD1457] opacity-75" style="animation-delay: 1.5s;" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M50 5 Q52 48 95 50 Q52 52 50 95 Q48 52 5 50 Q48 48 50 5 Z" />
+        </svg>
+
+        <!-- Barra superior muy discreta con botón de Admin -->
+        <div class="flex justify-end items-center mb-1 relative z-20">
+            <button onclick="openAdminLogin()" title="Panel de Administración" class="text-xs font-semibold text-[#6A1B9A]/70 hover:text-[#4A148C] bg-white/40 hover:bg-white/80 backdrop-blur-sm px-2.5 py-1 rounded-full transition flex items-center gap-1.5 shadow-sm">
+                <i class="fa-solid fa-lock text-[10px]"></i>
+                <span>Admin</span>
+            </button>
+        </div>
+
+        <!-- ENCABEZADO (Fiel al flyer) -->
+        <header class="relative z-10 mb-5">
+            <div class="flex flex-col sm:flex-row justify-between items-start gap-3">
+                
+                <!-- Izquierda: Título gigante "uñas EN TENDENCIA" -->
+                <div class="w-full sm:w-3/5">
+                    <h1 id="display-title-main" class="font-unas text-[5.2rem] sm:text-[6.2rem] text-[#110509] select-none">
+                        uñas
+                    </h1>
+                    <div class="flex items-baseline gap-2.5 mt-2 sm:mt-3 pl-1">
+                        <span id="display-title-en" class="font-slab text-xl sm:text-2xl text-[#110509] uppercase">
+                            EN
+                        </span>
+                        <span id="display-title-tendencia" class="font-tendencia text-4xl sm:text-5xl text-[#110509] uppercase tracking-tight">
+                            TENDENCIA
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Derecha: Instagram, Dirección y Logo MP -->
+                <div class="w-full sm:w-2/5 flex sm:flex-col justify-between sm:items-end items-center text-left sm:text-right gap-2">
+                    <div class="space-y-0.5">
+                        <a id="display-ig-link" href="https://instagram.com/mptratamientosesteticos" target="_blank" rel="noopener noreferrer" class="block text-xs sm:text-sm font-medium text-[#1A0A10] hover:text-[#880E4F] transition">
+                            <span id="display-ig">@mptratamientosesteticos</span>
+                        </a>
+                        <p id="display-address" class="text-xs sm:text-sm font-medium text-[#1A0A10] leading-snug max-w-[190px] sm:ml-auto">
+                            Av. Asamblea 1026, Parque Chacabuco
+                        </p>
+                    </div>
+
+                    <!-- Logo MP cuadrado lila -->
+                    <div class="mp-logo-box w-24 h-24 sm:w-28 sm:h-28 rounded-sm flex flex-col items-center justify-center p-2 text-white select-none shrink-0 mt-1">
+                        <span class="text-[7px] tracking-[0.2em] uppercase opacity-90 font-medium mb-0.5">Marisol Pinto</span>
+                        <div class="font-serif text-3xl sm:text-4xl font-bold tracking-wider leading-none flex items-center">
+                            <span>M</span>
+                            <span class="text-purple-200 text-lg mx-0.5"><i class="fa-solid fa-leaf text-xs"></i></span>
+                            <span>P</span>
+                        </div>
+                        <span class="text-[7px] tracking-[0.22em] uppercase font-semibold mt-1.5">TRATAMIENTOS</span>
+                        <span class="text-[6px] tracking-[0.25em] lowercase opacity-90">estéticos</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Subtítulo "LISTA DE PRECIOS" -->
+            <div class="mt-3 sm:mt-2 text-center sm:text-left sm:pl-6">
+                <h2 id="display-subtitle" class="text-lg sm:text-xl font-medium tracking-[0.28em] text-[#1A0A10] uppercase">
+                    LISTA DE PRECIOS
+                </h2>
+            </div>
+        </header>
+
+        <!-- SECCIÓN 1: SERVICIOS INDIVIDUALES -->
+        <section aria-label="Servicios de Manicuría" class="relative z-10 space-y-2.5 sm:space-y-3 mb-6">
+            <div id="services-container" class="space-y-2.5 sm:space-y-3">
+                <!-- Renderizado dinámico por JS -->
+            </div>
+        </section>
+
+        <!-- SECCIÓN 2: COMBOS -->
+        <section aria-label="Combos de Manos y Pies" class="relative z-10 mb-6">
+            <!-- Encabezado COMBOS con barra rosa pálido a la izquierda como en el flyer -->
+            <div class="flex items-center gap-3 mb-3">
+                <div class="h-9 sm:h-10 flex-1 bg-[#F8D1E0]/90 rounded-sm flex items-center justify-end pr-4 shadow-sm">
+                    <h3 class="font-slab text-lg sm:text-xl text-[#1A0A10] uppercase tracking-wide">
+                        COMBOS
+                    </h3>
+                </div>
+                <div class="w-24 sm:w-32"></div>
+            </div>
+
+            <div id="combos-container" class="space-y-2.5 sm:space-y-3">
+                <!-- Renderizado dinámico por JS -->
+            </div>
+        </section>
+
+        <!-- SECCIÓN 3: INFERIOR (Foto circular + Turno a la izquierda, PROMO DICIEMBRE a la derecha) -->
+        <section aria-label="Promociones y Contacto" class="relative z-10 mt-4">
+            <div class="grid grid-cols-1 sm:grid-cols-12 gap-4 items-end">
+                
+                <!-- Columna Izquierda: Círculo con imagen de manicura + PEDÍ TU TURNO + Teléfono -->
+                <div class="sm:col-span-5 flex flex-col items-center text-center order-2 sm:order-1 mt-2 sm:mt-0">
+                    <!-- Círculo decorativo con imagen de manicura -->
+                    <div class="relative w-44 h-44 sm:w-48 sm:h-48 rounded-full p-1.5 bg-gradient-to-tr from-[#F48FB1] via-[#FCE4EC] to-white shadow-lg mb-3 overflow-hidden group">
+                        <img 
+                            id="display-promo-image"
+                            src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=600&q=80" 
+                            onerror="this.onerror=null;this.src='https://placehold.co/400x400/F8BBD0/880E4F?text=U%C3%B1as+Rosa';"
+                            alt="Manicura esmaltado rosa pastel" 
+                            class="w-full h-full object-cover rounded-full transition-transform duration-500 group-hover:scale-105"
+                        >
+                    </div>
+
+                    <p class="text-sm sm:text-base font-semibold tracking-wider text-[#1A0A10] uppercase mb-1.5">
+                        PEDÍ TU TURNO
+                    </p>
+
+                    <!-- Pastilla lila con número de teléfono -->
+                    <a id="display-phone-pill" href="https://wa.me/5491159585236" target="_blank" rel="noopener noreferrer" class="w-full max-w-[220px] bg-[#CE93D8] hover:bg-[#BA68C8] active:scale-95 text-[#1A0A10] font-extrabold text-lg sm:text-xl py-2.5 px-4 rounded-xl shadow-md transition flex items-center justify-center gap-2">
+                        <i class="fa-brands fa-whatsapp text-xl text-[#1A0A10]"></i>
+                        <span id="display-phone">15 5958-5236</span>
+                    </a>
+                </div>
+
+                <!-- Columna Derecha: Título "PROMO DICIEMBRE" y Caja Violeta con Promociones -->
+                <div class="sm:col-span-7 flex flex-col items-center order-1 sm:order-2">
+                    <!-- Título Neón Violeta -->
+                    <div class="text-center leading-tight mb-2 select-none">
+                        <h3 id="display-promo-title" class="promo-neon-text text-3xl sm:text-4xl uppercase">
+                            PROMO<br>DICIEMBRE
+                        </h3>
+                    </div>
+
+                    <!-- Caja Violeta Intenso con las promos -->
+                    <div id="promos-container" class="w-full bg-gradient-to-b from-[#BA68C8] to-[#AB47BC] rounded-lg p-3.5 sm:p-4 shadow-lg text-white space-y-3.5">
+                        <!-- Renderizado dinámico por JS -->
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Pie de página informativo -->
+        <footer class="mt-10 pt-4 border-t border-[#AD1457]/15 text-center text-xs text-[#4A148C]/80 flex flex-col sm:flex-row items-center justify-between gap-2">
+            <p>© <span id="current-year">2026</span> MP Tratamientos Estéticos • Todos los derechos reservados</p>
+            <button onclick="openAdminLogin()" class="underline hover:text-[#4A148C] font-medium">
+                Acceso Administrador
+            </button>
+        </footer>
+    </main>
+
+    <!-- BOTÓN FLOTANTE DEL CARRITO DE COMPRAS / RESERVAS -->
+    <div id="floating-cart-wrapper" class="fixed bottom-4 right-4 z-40 transition-transform duration-300">
+        <button onclick="openCartModal()" class="bg-[#6A1B9A] hover:bg-[#4A148C] text-white rounded-full shadow-2xl px-4 py-3.5 sm:px-5 sm:py-4 flex items-center gap-3 border-2 border-purple-200 transition transform hover:scale-105 active:scale-95">
+            <div class="relative">
+                <i class="fa-solid fa-bag-shopping text-xl sm:text-2xl"></i>
+                <span id="cart-badge" class="absolute -top-2 -right-2.5 bg-[#EC407A] text-white text-[11px] font-bold w-5 h-5 rounded-full flex items-center justify-center shadow">
+                    0
+                </span>
+            </div>
+            <div class="text-left leading-tight">
+                <span class="block text-[10px] uppercase tracking-wider text-purple-200 font-semibold">Mi Reserva</span>
+                <span id="cart-floating-total" class="font-bold text-sm sm:text-base">$0</span>
+            </div>
+        </button>
+    </div>
+
+    <!-- TOAST DE NOTIFICACIÓN RÁPIDA -->
+    <div id="toast-notification" class="fixed top-4 left-1/2 -translate-x-1/2 z-50 bg-[#4A148C] text-white px-5 py-2.5 rounded-full shadow-xl text-sm font-medium flex items-center gap-2 opacity-0 pointer-events-none transition-opacity duration-300">
+        <i class="fa-solid fa-circle-check text-pink-300"></i>
+        <span id="toast-message">Servicio agregado</span>
+    </div>
+
+    <!-- =====================================================================
+         MODAL 1: CARRITO DE COMPRAS / RESERVA DE TURNO POR WHATSAPP
+         ===================================================================== -->
+    <div id="cart-modal" class="fixed inset-0 z-50 hidden bg-black/60 backdrop-blur-sm flex items-end sm:items-center justify-center p-0 sm:p-4">
+        <div class="bg-white w-full max-w-lg rounded-t-3xl sm:rounded-2xl shadow-2xl overflow-hidden flex flex-col max-h-[92vh] animate-fade-in">
+            
+            <!-- Header Modal Carrito -->
+            <div class="bg-gradient-to-r from-[#BA68C8] to-[#8E24AA] text-white px-5 py-4 flex items-center justify-between">
+                <div class="flex items-center gap-2.5">
+                    <i class="fa-solid fa-sparkles text-pink-200 text-lg"></i>
+                    <h3 class="font-bold text-lg">Tu Selección de Servicios</h3>
+                </div>
+                <button onclick="closeCartModal()" class="w-8 h-8 rounded-full bg-white/20 hover:bg-white/30 flex items-center justify-center transition">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <!-- Cuerpo del Carrito -->
+            <div class="p-5 overflow-y-auto space-y-4 flex-1">
+                <!-- Lista de ítems seleccionados -->
+                <div id="cart-items-list" class="space-y-3">
+                    <!-- Renderizado dinámico -->
+                </div>
+
+                <!-- Formulario opcional para personalizar el turno -->
+                <div id="cart-booking-form" class="pt-3 border-t border-purple-100 space-y-3 hidden">
+                    <h4 class="text-xs font-bold uppercase tracking-wider text-[#6A1B9A]">Datos para tu turno (Opcional)</h4>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <div>
+                            <label class="block text-xs font-semibold text-gray-600 mb-1">Tu Nombre</label>
+                            <input type="text" id="client-name" placeholder="Ej: Camila" class="w-full px-3 py-2 text-sm border border-purple-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-purple-400">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-gray-600 mb-1">Día / Horario preferido</label>
+                            <input type="text" id="client-schedule" placeholder="Ej: Viernes por la tarde" class="w-full px-3 py-2 text-sm border border-purple-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-purple-400">
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-gray-600 mb-1">Notas o aclaraciones</label>
+                        <input type="text" id="client-notes" placeholder="Ej: Tengo que retirar semipermanente anterior" class="w-full px-3 py-2 text-sm border border-purple-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-purple-400">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Modal Carrito -->
+            <div class="bg-purple-50 px-5 py-4 border-t border-purple-100">
+                <div class="flex items-center justify-between mb-3">
+                    <span class="text-sm font-semibold text-gray-600">Total Estimado:</span>
+                    <span id="cart-modal-total" class="text-2xl font-extrabold text-[#4A148C]">$0</span>
+                </div>
+                <div class="flex gap-2.5">
+                    <button id="clear-cart-btn" onclick="clearCart()" class="px-3.5 py-3 rounded-xl border border-red-200 text-red-600 hover:bg-red-50 text-sm font-semibold transition hidden" title="Vaciar carrito">
+                        <i class="fa-solid fa-trash-can"></i>
+                    </button>
+                    <button id="send-whatsapp-btn" onclick="sendOrderToWhatsApp()" class="flex-1 bg-[#25D366] hover:bg-[#1EBE5D] disabled:opacity-50 disabled:cursor-not-allowed text-white font-bold py-3 px-4 rounded-xl shadow-md transition flex items-center justify-center gap-2 text-sm sm:text-base">
+                        <i class="fa-brands fa-whatsapp text-xl"></i>
+                        <span>Pedir Turno por WhatsApp</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- =====================================================================
+         MODAL 2: LOGIN DE ADMINISTRADOR
+         ===================================================================== -->
+    <div id="admin-login-modal" class="fixed inset-0 z-50 hidden bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white w-full max-w-sm rounded-2xl shadow-2xl overflow-hidden">
+            <div class="bg-[#4A148C] text-white px-5 py-4 flex items-center justify-between">
+                <h3 class="font-bold text-base flex items-center gap-2">
+                    <i class="fa-solid fa-shield-halved text-purple-300"></i>
+                    Acceso Administrador
+                </h3>
+                <button onclick="closeAdminLogin()" class="text-white/80 hover:text-white">
+                    <i class="fa-solid fa-xmark text-lg"></i>
+                </button>
+            </div>
+            <form onsubmit="handleAdminLogin(event)" class="p-5 space-y-4">
+                <p class="text-xs text-gray-600">
+                    Ingresá el PIN de administrador para modificar precios, servicios, promociones y datos de contacto.
+                </p>
+                <div>
+                    <label class="block text-xs font-bold text-gray-700 mb-1">PIN de Acceso</label>
+                    <input type="password" id="admin-pin-input" inputmode="numeric" placeholder="••••" required class="w-full px-4 py-2.5 text-center text-lg tracking-[0.5em] font-bold border border-purple-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-purple-500">
+                    <p id="admin-login-error" class="text-xs text-red-600 font-semibold mt-1.5 hidden">
+                        PIN incorrecto. Intentá nuevamente.
+                    </p>
+                </div>
+                <div class="bg-purple-50 border border-purple-100 rounded-xl p-2.5 text-[11px] text-purple-800 flex items-center gap-2">
+                    <i class="fa-solid fa-circle-info text-purple-600"></i>
+                    <span>PIN por defecto: <strong>1234</strong> (podés cambiarlo adentro).</span>
+                </div>
+                <button type="submit" class="w-full bg-[#6A1B9A] hover:bg-[#4A148C] text-white font-bold py-2.5 rounded-xl shadow transition">
+                    Ingresar al Panel
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- =====================================================================
+         MODAL 3: PANEL DE ADMINISTRACIÓN COMPLETO
+         ===================================================================== -->
+    <div id="admin-panel-modal" class="fixed inset-0 z-50 hidden bg-black/70 backdrop-blur-sm flex items-center justify-center p-2 sm:p-4">
+        <div class="bg-white w-full max-w-3xl rounded-2xl shadow-2xl overflow-hidden flex flex-col max-h-[94vh]">
+            
+            <!-- Header Panel Admin -->
+            <div class="bg-gradient-to-r from-[#4A148C] to-[#7B1FA2] text-white px-5 py-4 flex items-center justify-between shrink-0">
+                <div>
+                    <h3 class="font-bold text-lg flex items-center gap-2">
+                        <i class="fa-solid fa-sliders text-pink-300"></i>
+                        Panel de Administración
+                    </h3>
+                    <p class="text-xs text-purple-200">Editá precios, textos, promociones y WhatsApp en tiempo real</p>
+                </div>
+                <button onclick="closeAdminPanel()" class="w-9 h-9 rounded-full bg-white/15 hover:bg-white/25 flex items-center justify-center transition">
+                    <i class="fa-solid fa-xmark text-lg"></i>
+                </button>
+            </div>
+
+            <!-- Pestañas de Navegación del Admin -->
+            <div class="flex border-b border-gray-200 bg-gray-50 px-3 pt-2 gap-1 overflow-x-auto shrink-0">
+                <button type="button" onclick="switchAdminTab('general')" id="tab-btn-general" class="admin-tab-btn px-4 py-2 text-xs sm:text-sm font-bold rounded-t-lg bg-white text-[#6A1B9A] border-t border-x border-gray-200">
+                    <i class="fa-solid fa-store mr-1.5"></i>Negocio y Contacto
+                </button>
+                <button type="button" onclick="switchAdminTab('services')" id="tab-btn-services" class="admin-tab-btn px-4 py-2 text-xs sm:text-sm font-semibold rounded-t-lg text-gray-600 hover:text-[#6A1B9A]">
+                    <i class="fa-solid fa-hand-sparkles mr-1.5"></i>Servicios y Combos
+                </button>
+                <button type="button" onclick="switchAdminTab('promos')" id="tab-btn-promos" class="admin-tab-btn px-4 py-2 text-xs sm:text-sm font-semibold rounded-t-lg text-gray-600 hover:text-[#6A1B9A]">
+                    <i class="fa-solid fa-tags mr-1.5"></i>Promociones
+                </button>
+                <button type="button" onclick="switchAdminTab('security')" id="tab-btn-security" class="admin-tab-btn px-4 py-2 text-xs sm:text-sm font-semibold rounded-t-lg text-gray-600 hover:text-[#6A1B9A]">
+                    <i class="fa-solid fa-key mr-1.5"></i>Seguridad y Respaldo
+                </button>
+            </div>
+
+            <!-- Contenido Scrolleable del Admin -->
+            <div class="p-5 overflow-y-auto flex-1 space-y-6">
+                
+                <!-- TAB 1: NEGOCIO Y CONTACTO -->
+                <div id="admin-tab-general" class="admin-tab-content space-y-4">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-xs font-bold text-gray-700 mb-1">Instagram (Handle)</label>
+                            <input type="text" id="edit-ig" class="w-full px-3 py-2 text-sm border border-gray-300 rounded-xl focus:ring-2 focus:ring-purple-500 outline-none">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-gray-700 mb-1">Dirección</label>
+                            <input type="text" id="edit-address" class="w-full px-3 py-2 text-sm border border-gray-300 rounded-xl focus:ring-2 focus:ring-purple-500 outline-none">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-gray-700 mb-1">Teléfono Visible (en pastilla)</label>
+                            <input type="text" id="edit-phone-display" placeholder="Ej: 15 5958-5236" class="w-full px-3 py-2 text-sm border border-gray-300 rounded-xl focus:ring-2 focus:ring-purple-500 outline-none">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-gray-700 mb-1">Nro. WhatsApp Internacional (solo números)</label>
+                            <input type="text" id="edit-whatsapp-number" placeholder="Ej: 5491159585236" class="w-full px-3 py-2 text-sm border border-gray-300 rounded-xl focus:ring-2 focus:ring-purple-500 outline-none">
+                            <span class="text-[11px] text-gray-500">Formato Argentina: 549 + código de área + número sin 15.</span>
+                        </div>
+                    </div>
+
+                    <div class="border-t pt-4">
+                        <h4 class="text-xs font-bold uppercase text-purple-800 mb-3">Textos del Encabezado</h4>
+                        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+                            <div>
+                                <label class="block text-xs font-semibold text-gray-600 mb-1">Palabra Principal</label>
+                                <input type="text" id="edit-title-main" class="w-full px-3 py-2 text-sm border border-gray-300 rounded-xl">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-gray-600 mb-1">Conector</label>
+                                <input type="text" id="edit-title-en" class="w-full px-3 py-2 text-sm border border-gray-300 rounded-xl">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-gray-600 mb-1">Palabra Destacada</label>
+                                <input type="text" id="edit-title-tendencia" class="w-full px-3 py-2 text-sm border border-gray-300 rounded-xl">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-gray-600 mb-1">Subtítulo</label>
+                                <input type="text" id="edit-subtitle" class="w-full px-3 py-2 text-sm border border-gray-300 rounded-xl">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="border-t pt-4">
+                        <h4 class="text-xs font-bold uppercase text-purple-800 mb-2">Imagen Circular de Manicura</h4>
+                        <div class="flex flex-col sm:flex-row gap-3 items-start sm:items-center">
+                            <img id="edit-image-preview" src="" alt="Preview" class="w-16 h-16 rounded-full object-cover border-2 border-purple-300 shrink-0">
+                            <div class="flex-1 w-full space-y-2">
+                                <input type="text" id="edit-image-url" placeholder="URL de imagen (https://...)" oninput="document.getElementById('edit-image-preview').src = this.value" class="w-full px-3 py-2 text-xs border border-gray-300 rounded-xl">
+                                <div class="flex items-center gap-2">
+                                    <label class="cursor-pointer bg-purple-100 hover:bg-purple-200 text-purple-800 text-xs font-semibold px-3 py-1.5 rounded-lg transition">
+                                        <i class="fa-solid fa-upload mr-1"></i> Subir foto desde celular/PC
+                                        <input type="file" accept="image/*" onchange="handleImageUpload(event)" class="hidden">
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB 2: SERVICIOS Y COMBOS -->
+                <div id="admin-tab-services" class="admin-tab-content hidden space-y-4">
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                        <p class="text-xs text-gray-600">Editá nombres, precios (en pesos sin puntos) o agregá nuevos servicios.</p>
+                        <div class="flex gap-2">
+                            <button type="button" onclick="addAdminServiceItem('servicio')" class="bg-purple-600 hover:bg-purple-700 text-white text-xs font-bold px-3 py-2 rounded-xl shadow-sm transition">
+                                + Nuevo Servicio
+                            </button>
+                            <button type="button" onclick="addAdminServiceItem('combo')" class="bg-pink-600 hover:bg-pink-700 text-white text-xs font-bold px-3 py-2 rounded-xl shadow-sm transition">
+                                + Nuevo Combo
+                            </button>
+                        </div>
+                    </div>
+
+                    <div id="admin-services-list" class="space-y-2.5">
+                        <!-- Renderizado dinámico de inputs de servicios -->
+                    </div>
+                </div>
+
+                <!-- TAB 3: PROMOCIONES -->
+                <div id="admin-tab-promos" class="admin-tab-content hidden space-y-4">
+                    <div>
+                        <label class="block text-xs font-bold text-gray-700 mb-1">Título de la Sección Promo (Ej: PROMO DICIEMBRE)</label>
+                        <input type="text" id="edit-promo-section-title" class="w-full px-3 py-2 text-sm font-bold border border-gray-300 rounded-xl">
+                        <span class="text-[11px] text-gray-500">Podés usar salto de línea o espacio (ej: PROMO ENERO).</span>
+                    </div>
+
+                    <div class="flex items-center justify-between pt-2">
+                        <h4 class="text-xs font-bold uppercase text-purple-800">Promociones Activas</h4>
+                        <button type="button" onclick="addAdminPromoItem()" class="bg-purple-600 hover:bg-purple-700 text-white text-xs font-bold px-3 py-2 rounded-xl shadow-sm transition">
+                            + Agregar Promoción
+                        </button>
+                    </div>
+
+                    <div id="admin-promos-list" class="space-y-3">
+                        <!-- Renderizado dinámico de promos -->
+                    </div>
+                </div>
+
+                <!-- TAB 4: SEGURIDAD Y RESPALDO -->
+                <div id="admin-tab-security" class="admin-tab-content hidden space-y-5">
+                    <div class="bg-purple-50 p-4 rounded-xl border border-purple-100 space-y-3">
+                        <h4 class="text-sm font-bold text-purple-900">Cambiar PIN de Administrador</h4>
+                        <div class="flex flex-col sm:flex-row gap-2">
+                            <input type="text" id="edit-new-pin" placeholder="Nuevo PIN (ej: 4589)" class="px-3 py-2 text-sm border border-purple-200 rounded-xl bg-white">
+                            <button type="button" onclick="updateAdminPin()" class="bg-[#6A1B9A] hover:bg-[#4A148C] text-white text-xs font-bold px-4 py-2 rounded-xl transition">
+                                Actualizar PIN
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="bg-gray-50 p-4 rounded-xl border border-gray-200 space-y-3">
+                        <h4 class="text-sm font-bold text-gray-800">Copia de Seguridad y Restauración</h4>
+                        <p class="text-xs text-gray-600">Podés descargar tus precios en un archivo JSON o restaurar los valores originales del flyer.</p>
+                        <div class="flex flex-wrap gap-2">
+                            <button type="button" onclick="exportConfigJSON()" class="bg-gray-800 hover:bg-black text-white text-xs font-bold px-3.5 py-2 rounded-xl transition">
+                                <i class="fa-solid fa-download mr-1.5"></i>Exportar Configuración
+                            </button>
+                            <label class="cursor-pointer bg-white border border-gray-300 hover:bg-gray-100 text-gray-800 text-xs font-bold px-3.5 py-2 rounded-xl transition">
+                                <i class="fa-solid fa-upload mr-1.5"></i>Importar JSON
+                                <input type="file" accept=".json" onchange="importConfigJSON(event)" class="hidden">
+                            </label>
+                            <button type="button" onclick="resetToFlyerDefaults()" class="bg-red-100 hover:bg-red-200 text-red-700 text-xs font-bold px-3.5 py-2 rounded-xl transition ml-auto">
+                                <i class="fa-solid fa-rotate-left mr-1.5"></i>Restaurar Flyer Original
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Footer Panel Admin -->
+            <div class="bg-gray-100 px-5 py-3.5 border-t border-gray-200 flex items-center justify-end gap-3 shrink-0">
+                <button type="button" onclick="closeAdminPanel()" class="px-4 py-2 rounded-xl text-sm font-semibold text-gray-600 hover:bg-gray-200 transition">
+                    Cancelar
+                </button>
+                <button type="button" onclick="saveAdminChanges()" class="bg-[#6A1B9A] hover:bg-[#4A148C] text-white font-bold px-6 py-2.5 rounded-xl shadow-md transition flex items-center gap-2 text-sm">
+                    <i class="fa-solid fa-floppy-disk"></i>
+                    <span>Guardar Cambios</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- =====================================================================
+         LÓGICA JAVASCRIPT (ESTADO, CARRITO, WHATSAPP Y PANEL ADMIN)
+         ===================================================================== -->
+    <script>
+        // 1. ESTADO INICIAL EXACTO DEL FLYER
+        const DEFAULT_DATA = {
+            pin: "1234",
+            business: {
+                instagram: "@mptratamientosesteticos",
+                address: "Av. Asamblea 1026, Parque Chacabuco",
+                phoneDisplay: "15 5958-5236",
+                whatsappNumber: "5491159585236",
+                titleMain: "uñas",
+                titleEn: "EN",
+                titleTendencia: "TENDENCIA",
+                subtitle: "LISTA DE PRECIOS",
+                promoImage: "https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=600&q=80",
+                promoSectionTitle: "PROMO DICIEMBRE"
+            },
+            services: [
+                { id: "srv-1", category: "servicio", name: "ESMALTADO TRADICIONAL", price: 20000 },
+                { id: "srv-2", category: "servicio", name: "ESMALTADO SEMIPERMANENTE", price: 30000 },
+                { id: "srv-3", category: "servicio", name: "KAPPING", price: 35000 },
+                { id: "srv-4", category: "servicio", name: "SOFT GEL", price: 40000 },
+                { id: "cmb-1", category: "combo", name: "MANOS Y PIES TRADICIONAL", price: 30000 },
+                { id: "cmb-2", category: "combo", name: "MANOS Y PIES SEMIPERMANENTE", price: 40000 }
+            ],
+            promos: [
+                {
+                    id: "prm-1",
+                    title: "VIENEN 2 Y ABONAN MANOS SEMIPERMANENTE A $50.000",
+                    savingText: "(AHORRAN $10.000)",
+                    price: 50000
+                },
+                {
+                    id: "prm-2",
+                    title: "VIENEN 2 Y ABONAN COMBO MANOS Y PIES SEMIPERMANENTE A $70.000",
+                    savingText: "(AHORRAN $10.000)",
+                    price: 70000
+                }
+            ]
+        };
+
+        const STORAGE_KEY = "mp_estetica_flyer_v1";
+        let appData = loadAppData();
+        let cart = []; // Array de { id, name, price, qty, type }
+
+        // Cargar datos desde localStorage o usar valores por defecto
+        function loadAppData() {
+            try {
+                const saved = localStorage.getItem(STORAGE_KEY);
+                if (saved) {
+                    const parsed = JSON.parse(saved);
+                    return {
+                        ...DEFAULT_DATA,
+                        ...parsed,
+                        business: { ...DEFAULT_DATA.business, ...(parsed.business || {}) }
+                    };
+                }
+            } catch (e) {
+                console.error("Error cargando datos locales:", e);
+            }
+            return JSON.parse(JSON.stringify(DEFAULT_DATA));
+        }
+
+        function persistAppData() {
+            try {
+                localStorage.setItem(STORAGE_KEY, JSON.stringify(appData));
+            } catch (e) {
+                showToast("Error al guardar en el navegador (imagen muy pesada)");
+            }
+        }
+
+        // Formateador de moneda argentina ($20.000)
+        function formatARS(num) {
+            const n = Number(num) || 0;
+            return "$" + n.toLocaleString("es-AR");
+        }
+
+        // Mostrar notificación toast
+        let toastTimeout;
+        function showToast(msg) {
+            const toast = document.getElementById("toast-notification");
+            document.getElementById("toast-message").textContent = msg;
+            toast.classList.remove("opacity-0");
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toast.classList.add("opacity-0");
+            }, 2400);
+        }
+
+        // =====================================================================
+        // 2. RENDERIZADO DE LA VISTA PRINCIPAL (FLYER INTERACTIVO)
+        // =====================================================================
+        function renderFlyer() {
+            const b = appData.business;
+
+            // Textos del encabezado
+            document.getElementById("display-title-main").textContent = b.titleMain;
+            document.getElementById("display-title-en").textContent = b.titleEn;
+            document.getElementById("display-title-tendencia").textContent = b.titleTendencia;
+            document.getElementById("display-subtitle").textContent = b.subtitle;
+
+            // Instagram y Dirección
+            document.getElementById("display-ig").textContent = b.instagram;
+            const igHandleClean = b.instagram.replace("@", "").trim();
+            document.getElementById("display-ig-link").href = `https://instagram.com/${igHandleClean}`;
+            document.getElementById("display-address").textContent = b.address;
+
+            // Teléfono y WhatsApp
+            document.getElementById("display-phone").textContent = b.phoneDisplay;
+            const cleanWa = (b.whatsappNumber || "").replace(/\D/g, "");
+            document.getElementById("display-phone-pill").href = `https://wa.me/${cleanWa}?text=${encodeURIComponent("Hola! Quisiera consultar por un turno para uñas.")}`;
+
+            // Imagen circular
+            const imgEl = document.getElementById("display-promo-image");
+            if (b.promoImage) {
+                imgEl.src = b.promoImage;
+            }
+
+            // Título de Promo (con salto de línea si tiene 2 palabras principales)
+            const promoTitleEl = document.getElementById("display-promo-title");
+            const words = (b.promoSectionTitle || "PROMO DICIEMBRE").trim().split(/\s+/);
+            if (words.length === 2) {
+                promoTitleEl.innerHTML = `${escapeHTML(words[0])}<br>${escapeHTML(words[1])}`;
+            } else {
+                promoTitleEl.textContent = b.promoSectionTitle;
+            }
+
+            // Renderizar Servicios Individuales
+            const servicesContainer = document.getElementById("services-container");
+            const individualServices = appData.services.filter(s => s.category === "servicio");
+            servicesContainer.innerHTML = individualServices.map(item => createServiceRowHTML(item, "servicio")).join("");
+
+            // Renderizar Combos
+            const combosContainer = document.getElementById("combos-container");
+            const comboServices = appData.services.filter(s => s.category === "combo");
+            combosContainer.innerHTML = comboServices.map(item => createServiceRowHTML(item, "combo")).join("");
+
+            // Renderizar Promociones
+            const promosContainer = document.getElementById("promos-container");
+            promosContainer.innerHTML = appData.promos.map(promo => {
+                const inCart = cart.find(c => c.id === promo.id);
+                return `
+                    <div class="group relative rounded-lg p-2 -m-1 transition hover:bg-white/10">
+                        <p class="font-extrabold text-xs sm:text-sm leading-snug tracking-wide uppercase">
+                            ${escapeHTML(promo.title)}
+                        </p>
+                        ${promo.savingText ? `
+                            <p class="font-extrabold text-xs sm:text-sm text-pink-100 mt-0.5 uppercase">
+                                ${escapeHTML(promo.savingText)}
+                            </p>
+                        ` : ""}
+                        <div class="mt-2 flex items-center justify-between gap-2">
+                            <span class="text-xs font-bold bg-white/20 px-2.5 py-0.5 rounded-full">
+                                ${formatARS(promo.price)}
+                            </span>
+                            <button onclick="addToCart('${promo.id}', 'promo')" class="bg-white text-[#6A1B9A] hover:bg-pink-100 active:scale-95 text-xs font-extrabold px-3 py-1.5 rounded-full shadow-sm transition flex items-center gap-1.5">
+                                <i class="fa-solid ${inCart ? 'fa-check' : 'fa-plus'} text-[10px]"></i>
+                                <span>${inCart ? `Agregada (${inCart.qty})` : 'Aprovechar Promo'}</span>
+                            </button>
+                        </div>
+                    </div>
+                `;
+            }).join("");
+        }
+
+        // Genera cada fila de servicio o combo respetando exactamente el layout del flyer
+        function createServiceRowHTML(item, type) {
+            const isCombo = type === "combo";
+            const barBg = isCombo ? "bg-[#F8D1E0]/95 hover:bg-[#F8BBD0]" : "bg-[#CE93D8] hover:bg-[#C37FD0]";
+            const inCart = cart.find(c => c.id === item.id);
+
+            return `
+                <div class="flex items-center justify-between gap-2 sm:gap-3">
+                    <!-- Barra izquierda con el nombre del servicio -->
+                    <div class="flex-1 ${barBg} transition-colors rounded-sm px-3.5 sm:px-4 py-2.5 sm:py-3 shadow-sm flex items-center justify-between gap-2">
+                        <span class="font-slab text-xs sm:text-[15px] text-[#1A0A10] uppercase leading-tight">
+                            ${escapeHTML(item.name)}
+                        </span>
+                    </div>
+
+                    <!-- Precio a la derecha + botón táctil de agregar -->
+                    <div class="flex items-center gap-1.5 sm:gap-2.5 shrink-0">
+                        <span class="font-slab text-base sm:text-xl text-[#1A0A10] min-w-[82px] sm:min-w-[98px] text-right">
+                            ${formatARS(item.price)}
+                        </span>
+                        <button 
+                            onclick="addToCart('${item.id}', '${type}')" 
+                            title="Agregar al carrito"
+                            class="w-9 h-9 sm:w-10 sm:h-10 rounded-full ${inCart ? 'bg-[#6A1B9A] text-white' : 'bg-white/80 hover:bg-white text-[#6A1B9A]'} border border-purple-300 shadow-sm flex items-center justify-center transition transform active:scale-90 relative"
+                        >
+                            <i class="fa-solid fa-plus text-xs sm:text-sm"></i>
+                            ${inCart ? `<span class="absolute -top-1.5 -right-1.5 bg-[#EC407A] text-white text-[10px] font-bold w-4 h-4 rounded-full flex items-center justify-center">${inCart.qty}</span>` : ''}
+                        </button>
+                    </div>
+                </div>
+            `;
+        }
+
+        function escapeHTML(str) {
+            return String(str || "")
+                .replace(/&/g, "&amp;")
+                .replace(/</g, "&lt;")
+                .replace(/>/g, "&gt;")
+                .replace(/"/g, "&quot;");
+        }
+
+        // =====================================================================
+        // 3. LÓGICA DEL CARRITO DE COMPRAS / RESERVA
+        // =====================================================================
+        function addToCart(id, type) {
+            let sourceItem = null;
+            if (type === "promo") {
+                const p = appData.promos.find(x => x.id === id);
+                if (p) sourceItem = { id: p.id, name: p.title, price: Number(p.price), type: "Promoción" };
+            } else {
+                const s = appData.services.find(x => x.id === id);
+                if (s) sourceItem = { id: s.id, name: s.name, price: Number(s.price), type: s.category === "combo" ? "Combo" : "Servicio" };
+            }
+
+            if (!sourceItem) return;
+
+            const existing = cart.find(c => c.id === id);
+            if (existing) {
+                existing.qty += 1;
+            } else {
+                cart.push({ ...sourceItem, qty: 1 });
+            }
+
+            updateCartUI();
+            renderFlyer();
+            showToast(`Agregado: ${sourceItem.name}`);
+        }
+
+        function updateCartQty(id, delta) {
+            const idx = cart.findIndex(c => c.id === id);
+            if (idx === -1) return;
+
+            cart[idx].qty += delta;
+            if (cart[idx].qty <= 0) {
+                cart.splice(idx, 1);
+            }
+
+            updateCartUI();
+            renderFlyer();
+            renderCartModalItems();
+        }
+
+        function clearCart() {
+            cart = [];
+            updateCartUI();
+            renderFlyer();
+            renderCartModalItems();
+            showToast("Carrito vaciado");
+        }
+
+        function updateCartUI() {
+            const totalQty = cart.reduce((acc, item) => acc + item.qty, 0);
+            const totalAmount = cart.reduce((acc, item) => acc + (item.price * item.qty), 0);
+
+            document.getElementById("cart-badge").textContent = totalQty;
+            document.getElementById("cart-floating-total").textContent = formatARS(totalAmount);
+            document.getElementById("cart-modal-total").textContent = formatARS(totalAmount);
+        }
+
+        function openCartModal() {
+            renderCartModalItems();
+            document.getElementById("cart-modal").classList.remove("hidden");
+        }
+
+        function closeCartModal() {
+            document.getElementById("cart-modal").classList.add("hidden");
+        }
+
+        function renderCartModalItems() {
+            const listEl = document.getElementById("cart-items-list");
+            const formEl = document.getElementById("cart-booking-form");
+            const clearBtn = document.getElementById("clear-cart-btn");
+            const sendBtn = document.getElementById("send-whatsapp-btn");
+
+            if (cart.length === 0) {
+                listEl.innerHTML = `
+                    <div class="text-center py-8 space-y-2">
+                        <div class="w-14 h-14 bg-purple-100 text-purple-500 rounded-full flex items-center justify-center mx-auto text-2xl">
+                            <i class="fa-solid fa-hand-sparkles"></i>
+                        </div>
+                        <p class="font-bold text-gray-700">Todavía no elegiste ningún servicio</p>
+                        <p class="text-xs text-gray-500">Tocá el botón <span class="font-bold text-purple-700">+</span> al lado de cada servicio o promoción para armar tu turno.</p>
+                    </div>
+                `;
+                formEl.classList.add("hidden");
+                clearBtn.classList.add("hidden");
+                sendBtn.disabled = true;
+                return;
+            }
+
+            formEl.classList.remove("hidden");
+            clearBtn.classList.remove("hidden");
+            sendBtn.disabled = false;
+
+            listEl.innerHTML = cart.map(item => `
+                <div class="flex items-center justify-between gap-3 bg-purple-50/70 border border-purple-100 p-3 rounded-xl">
+                    <div class="flex-1 min-w-0">
+                        <span class="text-[10px] font-bold uppercase tracking-wider text-purple-600">${item.type}</span>
+                        <h4 class="font-bold text-xs sm:text-sm text-gray-900 truncate">${escapeHTML(item.name)}</h4>
+                        <p class="text-xs font-semibold text-gray-600">${formatARS(item.price)} c/u</p>
+                    </div>
+                    <div class="flex items-center gap-2 shrink-0">
+                        <button onclick="updateCartQty('${item.id}', -1)" class="w-7 h-7 rounded-lg bg-white border border-purple-200 text-purple-800 hover:bg-purple-100 font-bold flex items-center justify-center">
+                            -
+                        </button>
+                        <span class="w-5 text-center text-sm font-bold">${item.qty}</span>
+                        <button onclick="updateCartQty('${item.id}', 1)" class="w-7 h-7 rounded-lg bg-purple-600 text-white hover:bg-purple-700 font-bold flex items-center justify-center">
+                            +
+                        </button>
+                    </div>
+                </div>
+            `).join("");
+        }
+
+        function sendOrderToWhatsApp() {
+            if (cart.length === 0) return;
+
+            const name = document.getElementById("client-name").value.trim();
+            const schedule = document.getElementById("client-schedule").value.trim();
+            const notes = document.getElementById("client-notes").value.trim();
+            const total = cart.reduce((acc, i) => acc + (i.price * i.qty), 0);
+
+            let message = `Hola *MP Tratamientos Estéticos*! 💅✨\nQuisiera pedir un turno para los siguientes servicios:\n\n`;
+
+            cart.forEach(item => {
+                message += `• ${item.qty}x *${item.name}* (${formatARS(item.price * item.qty)})\n`;
+            });
+
+            message += `\n*Total estimado:* ${formatARS(total)}\n`;
+
+            if (name) message += `*Nombre:* ${name}\n`;
+            if (schedule) message += `*Disponibilidad:* ${schedule}\n`;
+            if (notes) message += `*Notas:* ${notes}\n`;
+
+            message += `\n¡Muchas gracias!`;
+
+            const cleanPhone = (appData.business.whatsappNumber || "5491159585236").replace(/\D/g, "");
+            const waUrl = `https://wa.me/${cleanPhone}?text=${encodeURIComponent(message)}`;
+            window.open(waUrl, "_blank", "noopener,noreferrer");
+        }
+
+        // =====================================================================
+        // 4. PANEL DE ADMINISTRACIÓN
+        // =====================================================================
+        let tempServices = [];
+        let tempPromos = [];
+
+        function openAdminLogin() {
+            document.getElementById("admin-pin-input").value = "";
+            document.getElementById("admin-login-error").classList.add("hidden");
+            document.getElementById("admin-login-modal").classList.remove("hidden");
+            setTimeout(() => document.getElementById("admin-pin-input").focus(), 100);
+        }
+
+        function closeAdminLogin() {
+            document.getElementById("admin-login-modal").classList.add("hidden");
+        }
+
+        function handleAdminLogin(e) {
+            e.preventDefault();
+            const entered = document.getElementById("admin-pin-input").value.trim();
+            if (entered === String(appData.pin)) {
+                closeAdminLogin();
+                openAdminPanel();
+            } else {
+                document.getElementById("admin-login-error").classList.remove("hidden");
+            }
+        }
+
+        function openAdminPanel() {
+            // Cargar valores actuales en los inputs
+            const b = appData.business;
+            document.getElementById("edit-ig").value = b.instagram;
+            document.getElementById("edit-address").value = b.address;
+            document.getElementById("edit-phone-display").value = b.phoneDisplay;
+            document.getElementById("edit-whatsapp-number").value = b.whatsappNumber;
+            document.getElementById("edit-title-main").value = b.titleMain;
+            document.getElementById("edit-title-en").value = b.titleEn;
+            document.getElementById("edit-title-tendencia").value = b.titleTendencia;
+            document.getElementById("edit-subtitle").value = b.subtitle;
+            document.getElementById("edit-image-url").value = b.promoImage;
+            document.getElementById("edit-image-preview").src = b.promoImage;
+            document.getElementById("edit-promo-section-title").value = b.promoSectionTitle;
+
+            tempServices = JSON.parse(JSON.stringify(appData.services));
+            tempPromos = JSON.parse(JSON.stringify(appData.promos));
+
+            renderAdminServicesList();
+            renderAdminPromosList();
+            switchAdminTab("general");
+            document.getElementById("admin-panel-modal").classList.remove("hidden");
+        }
+
+        function closeAdminPanel() {
+            document.getElementById("admin-panel-modal").classList.add("hidden");
+        }
+
+        function switchAdminTab(tabName) {
+            document.querySelectorAll(".admin-tab-content").forEach(el => el.classList.add("hidden"));
+            document.getElementById(`admin-tab-${tabName}`).classList.remove("hidden");
+
+            document.querySelectorAll(".admin-tab-btn").forEach(btn => {
+                btn.classList.remove("bg-white", "text-[#6A1B9A]", "border-t", "border-x", "border-gray-200", "font-bold");
+                btn.classList.add("text-gray-600", "font-semibold");
+            });
+
+            const activeBtn = document.getElementById(`tab-btn-${tabName}`);
+            activeBtn.classList.add("bg-white", "text-[#6A1B9A]", "border-t", "border-x", "border-gray-200", "font-bold");
+            activeBtn.classList.remove("text-gray-600", "font-semibold");
+        }
+
+        function renderAdminServicesList() {
+            const container = document.getElementById("admin-services-list");
+            container.innerHTML = tempServices.map((srv, index) => `
+                <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2 bg-gray-50 p-3 rounded-xl border border-gray-200">
+                    <select onchange="tempServices[${index}].category = this.value" class="px-2.5 py-2 text-xs font-bold rounded-lg border border-gray-300 bg-white">
+                        <option value="servicio" ${srv.category === 'servicio' ? 'selected' : ''}>Servicio</option>
+                        <option value="combo" ${srv.category === 'combo' ? 'selected' : ''}>Combo</option>
+                    </select>
+                    <input type="text" value="${escapeHTML(srv.name)}" oninput="tempServices[${index}].name = this.value" placeholder="Nombre del servicio" class="flex-1 px-3 py-2 text-xs sm:text-sm font-semibold border border-gray-300 rounded-lg bg-white">
+                    <div class="flex items-center gap-2">
+                        <div class="relative flex-1 sm:w-32">
+                            <span class="absolute left-3 top-1/2 -translate-y-1/2 text-xs font-bold text-gray-500">$</span>
+                            <input type="number" value="${srv.price}" oninput="tempServices[${index}].price = Number(this.value)" placeholder="Precio" class="w-full pl-6 pr-2 py-2 text-xs sm:text-sm font-bold border border-gray-300 rounded-lg bg-white">
+                        </div>
+                        <button type="button" onclick="removeAdminService(${index})" class="w-9 h-9 rounded-lg bg-red-100 hover:bg-red-200 text-red-600 flex items-center justify-center shrink-0" title="Eliminar">
+                            <i class="fa-solid fa-trash-can text-xs"></i>
+                        </button>
+                    </div>
+                </div>
+            `).join("");
+        }
+
+        function addAdminServiceItem(category) {
+            tempServices.push({
+                id: "item-" + Date.now(),
+                category: category,
+                name: category === "combo" ? "NUEVO COMBO" : "NUEVO SERVICIO",
+                price: 25000
+            });
+            renderAdminServicesList();
+        }
+
+        function removeAdminService(index) {
+            tempServices.splice(index, 1);
+            renderAdminServicesList();
+        }
+
+        function renderAdminPromosList() {
+            const container = document.getElementById("admin-promos-list");
+            container.innerHTML = tempPromos.map((prm, index) => `
+                <div class="bg-purple-50/70 p-3.5 rounded-xl border border-purple-200 space-y-2.5">
+                    <div class="flex items-start justify-between gap-2">
+                        <label class="text-[11px] font-bold uppercase text-purple-800">Promoción #${index + 1}</label>
+                        <button type="button" onclick="removeAdminPromo(${index})" class="text-xs text-red-600 hover:underline font-semibold">
+                            Eliminar
+                        </button>
+                    </div>
+                    <textarea rows="2" oninput="tempPromos[${index}].title = this.value" placeholder="Texto principal de la promo" class="w-full px-3 py-2 text-xs sm:text-sm font-semibold border border-purple-200 rounded-lg bg-white">${escapeHTML(prm.title)}</textarea>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                        <div>
+                            <label class="block text-[11px] font-semibold text-gray-600 mb-1">Texto de Ahorro (opcional)</label>
+                            <input type="text" value="${escapeHTML(prm.savingText)}" oninput="tempPromos[${index}].savingText = this.value" placeholder="Ej: (AHORRAN $10.000)" class="w-full px-3 py-1.5 text-xs border border-purple-200 rounded-lg bg-white">
+                        </div>
+                        <div>
+                            <label class="block text-[11px] font-semibold text-gray-600 mb-1">Precio Final ($)</label>
+                            <input type="number" value="${prm.price}" oninput="tempPromos[${index}].price = Number(this.value)" class="w-full px-3 py-1.5 text-xs font-bold border border-purple-200 rounded-lg bg-white">
+                        </div>
+                    </div>
+                </div>
+            `).join("");
+        }
+
+        function addAdminPromoItem() {
+            tempPromos.push({
+                id: "prm-" + Date.now(),
+                title: "NUEVA PROMO ESPECIAL",
+                savingText: "(AHORRAN $5.000)",
+                price: 45000
+            });
+            renderAdminPromosList();
+        }
+
+        function removeAdminPromo(index) {
+            tempPromos.splice(index, 1);
+            renderAdminPromosList();
+        }
+
+        function handleImageUpload(event) {
+            const file = event.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                document.getElementById("edit-image-url").value = e.target.result;
+                document.getElementById("edit-image-preview").src = e.target.result;
+            };
+            reader.readAsDataURL(file);
+        }
+
+        function updateAdminPin() {
+            const newPin = document.getElementById("edit-new-pin").value.trim();
+            if (newPin.length < 4) {
+                showToast("El PIN debe tener al menos 4 caracteres");
+                return;
+            }
+            appData.pin = newPin;
+            persistAppData();
+            document.getElementById("edit-new-pin").value = "";
+            showToast("PIN actualizado correctamente");
+        }
+
+        function saveAdminChanges() {
+            appData.business = {
+                instagram: document.getElementById("edit-ig").value.trim() || "@mptratamientosesteticos",
+                address: document.getElementById("edit-address").value.trim(),
+                phoneDisplay: document.getElementById("edit-phone-display").value.trim(),
+                whatsappNumber: document.getElementById("edit-whatsapp-number").value.trim(),
+                titleMain: document.getElementById("edit-title-main").value.trim() || "uñas",
+                titleEn: document.getElementById("edit-title-en").value.trim() || "EN",
+                titleTendencia: document.getElementById("edit-title-tendencia").value.trim() || "TENDENCIA",
+                subtitle: document.getElementById("edit-subtitle").value.trim() || "LISTA DE PRECIOS",
+                promoImage: document.getElementById("edit-image-url").value.trim() || DEFAULT_DATA.business.promoImage,
+                promoSectionTitle: document.getElementById("edit-promo-section-title").value.trim() || "PROMO DICIEMBRE"
+            };
+
+            appData.services = tempServices.filter(s => s.name.trim() !== "");
+            appData.promos = tempPromos.filter(p => p.title.trim() !== "");
+
+            // Actualizar precios en el carrito si ya había ítems agregados
+            cart = cart.map(cItem => {
+                const srv = appData.services.find(s => s.id === cItem.id);
+                if (srv) return { ...cItem, name: srv.name, price: Number(srv.price) };
+                const prm = appData.promos.find(p => p.id === cItem.id);
+                if (prm) return { ...cItem, name: prm.title, price: Number(prm.price) };
+                return cItem;
+            });
+
+            persistAppData();
+            renderFlyer();
+            updateCartUI();
+            closeAdminPanel();
+            showToast("¡Cambios guardados y publicados!");
+        }
+
+        function exportConfigJSON() {
+            const dataStr = "data:text/json;charset=utf-8," + encodeURIComponent(JSON.stringify(appData, null, 2));
+            const dlAnchor = document.createElement("a");
+            dlAnchor.setAttribute("href", dataStr);
+            dlAnchor.setAttribute("download", "mp_tratamientos_precios.json");
+            document.body.appendChild(dlAnchor);
+            dlAnchor.click();
+            dlAnchor.remove();
+        }
+
+        function importConfigJSON(event) {
+            const file = event.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                try {
+                    const imported = JSON.parse(e.target.result);
+                    if (imported.business && imported.services) {
+                        appData = imported;
+                        persistAppData();
+                        openAdminPanel();
+                        renderFlyer();
+                        showToast("Configuración importada con éxito");
+                    } else {
+                        showToast("El archivo JSON no es válido");
+                    }
+                } catch (err) {
+                    showToast("Error al leer el archivo JSON");
+                }
+            };
+            reader.readAsText(file);
+        }
+
+        function resetToFlyerDefaults() {
+            const currentPin = appData.pin;
+            appData = JSON.parse(JSON.stringify(DEFAULT_DATA));
+            appData.pin = currentPin;
+            persistAppData();
+            openAdminPanel();
+            renderFlyer();
+            showToast("Valores originales del flyer restaurados");
+        }
+
+        // Inicialización al cargar la página
+        window.addEventListener("DOMContentLoaded", () => {
+            document.getElementById("current-year").textContent = new Date().getFullYear();
+            renderFlyer();
+            updateCartUI();
+        });
+    </script>
+</body>
+</html>
